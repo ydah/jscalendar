@@ -1,16 +1,16 @@
 {
   "jscalendar": {
     "url": "https://www.iana.org/assignments/jscalendar/jscalendar.xml",
-    "sha256": "3927785737c3e6d11cbb44741cf7e9b094bb799f84923745bef1aff090616ca3"
+    "sha256": "b928f9900702faf3f91d5be34e40bff76484ace9f8cc6bc3f30874b83fe4cace"
   },
   "rel": {
     "url": "https://www.iana.org/assignments/link-relations/link-relations.xml",
-    "sha256": "ec9f7285fb6c7b44c1af716c9423a65cb8c13aa623f3871c35097ebaf7a8cdab",
+    "sha256": "a6ca96e92d73e588e5d366837fd21f551f9814c43fd3369257aefa59247f88ef",
     "filename": "link-relations.xml"
   },
   "locationType": {
     "url": "https://www.iana.org/assignments/location-type-registry/location-type-registry.xml",
-    "sha256": "3b5ec915e2beac34c011e1dd12a2ed5410cd0254c65890ee83f564b102b23350",
+    "sha256": "534e888f4dc1ee748050edc125fefaf9084186299c6c71753dcb389b771c7402",
     "filename": "location-types.xml"
   },
   "rscale": {
